@@ -6,8 +6,9 @@ import Playlist from './components/Playlist.jsx';
 import Reasons from './components/Reasons.jsx';
 import Details from './components/Details.jsx';
 import Footer from './components/Footer.jsx';
+import Countdown from './components/Countdown.jsx';
 
-export default function App() {
+function Site() {
   useReveal();
   useArabicSupport();
   return (
@@ -16,8 +17,16 @@ export default function App() {
       <Gallery {...DATA.gallery} />
       <Playlist {...DATA.playlist} />
       <Reasons {...DATA.reasons} />
-      <Details {...DATA.details} />
+      {/* <Details {...DATA.details} /> */}
       <Footer {...DATA.footer} />
     </>
+  );
+}
+
+export default function App() {
+  return (
+    <Countdown>
+      <Site />
+    </Countdown>
   );
 }

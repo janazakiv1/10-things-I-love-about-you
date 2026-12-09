@@ -1,9 +1,4 @@
-/* =========================================================
-   EDIT EVERYTHING HERE. Text, photos, songs, dates, jokes.
-   Photos: replace `src` with a path/URL (e.g. "/photos/us.jpg", files go in public/photos/).
-   Leave src empty to show a placeholder.
-   Arabic works anywhere: just type it in any text field.
-   ========================================================= */
+
 export const DATA = {
   meta: { left: "جَنَى", right: "DEC. 22 · 2026" },
   hero: {
@@ -30,7 +25,7 @@ export const DATA = {
     { title:"Makan Fi Albak", artist:"Marwan Mousa (ft donia wael)", why:"مش بشبع حتى لو هشوفك كل يوم، مش عارفة ليه، انت عارف ؟", art:"/photos/music/mmousa.jfif", spotify:"https://open.spotify.com/track/42sQoFE6NB2odEbTGP1vvU?autoplay_ok=1", embed:"" },
     { title:"Ana Baashaq El Bahr", artist:"Najat Al Saghira", why:"أصل انا بعشق البحر، زيك يا حبيبي حنون! بحب الأغنية دي ومعرفش ليه بس بتخليني أفكر فيك برضو", art:"/photos/music/bahr.jfif", spotify:"https://open.spotify.com/track/55HS624LYOCR3QwOUxWbMJ?autoplay_ok=1", embed:"" },
     { title:"Otlob Enaya", artist:"Layla Mourad", why:"انت عارف ليه ;)", art:"/photos/music/lmourad.webp", spotify:"https://open.spotify.com/track/0TpTynbLSibkXanupufbtd?autoplay_ok=1", embed:"" },
-    { title:"Habeeby Da", artist:"TUL8TE", why:"بتفكرني بأغاني توليت عمتا ، بس دي شوية زيادة يعني", art:"/photos/music/habeeby.jfif", spotify:"https://open.spotify.com/track/0nHYCn2olPodsflSaKiDt3?autoplay_ok=1", embed:"" }
+    { title:"Habeeby Da", artist:"TUL8TE", why:"  for some reason بتفكرني بأغاني توليت عمتا ، بس دي شوية زيادة يعني", art:"/photos/music/habeeby.jfif", spotify:"https://open.spotify.com/track/0nHYCn2olPodsflSaKiDt3?autoplay_ok=1", embed:"" }
 
     /* embed: paste the ID from a Spotify track link, e.g. "4uLU6hMCjMI75M1A2tKUQC" */
     /* color: optional, forces the CD color, e.g. color:"#25414C" (otherwise it's picked from the cover) */
@@ -62,5 +57,5 @@ export const DATA = {
       { phrase:"“Inside joke #3”", meaning:"What it means (only we know)." }
     ]
   },
-  footer: { line: "Always, a little more than yesterday.", sign: "— YOUR NAME" }
+  footer: { line: "LOVE YOU ALWAYSS HAPPY BIRTHDAY YAHYATE KOLAHAAAAAAAAA", sign: "— juji" }
 };
